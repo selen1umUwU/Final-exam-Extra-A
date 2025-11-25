@@ -1,0 +1,16 @@
+[
+    {
+        "code": "AUS1",
+        "name": "english",
+        "credits": 3.0,
+        "semester": "1",
+        "score": 90.0
+    },
+    {
+        "code": "AUS12",
+        "name": "eng",
+        "credits": 4.0,
+        "semester": "1",
+        "score": 90.0
+    }
+]
